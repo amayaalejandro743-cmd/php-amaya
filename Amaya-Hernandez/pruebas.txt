@@ -1,0 +1,10 @@
+Integrantes A y B: Alejandro Amaya y Endri Hernandez
+
+Código | Cantidad | Esperado                                                              | Obtenido                                                  | Cumple
+102    | 2        | Venta por $16000. El cuaderno pasa de 6 a 4 unidades.                 | Venta por $16000. El cuaderno pasa de 6 a 4 unidades.     | Sí
+103    | 100      | Rechazo por existencias insuficientes. El borrador sigue en 8.        | Rechazo por existencias insuficientes.                    | Sí 
+999    | 1        | Rechazo por producto inexistente. Inventario sin cambios.             | Rechazo por producto inexistente.                         | Sí 
+101    | 0        | Rechazo por cantidad inválida. El lápiz sigue en 15.                  | Rechazo por cantidad inválida.                            | Sí 
+101    | -1       | Rechazo por cantidad inválida. El lápiz sigue en 15.                  | Rechazo por cantidad inválida.                            | Sí
+101    | 1.5      | Rechazo porque la cantidad no es entera. El lápiz sigue en 15.        | Rechazo por cantidad inválida.                            | Sí 
+
